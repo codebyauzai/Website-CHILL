@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masuk</title>
+  <link rel="stylesheet" href="Login.css" />
+</head>
+<body>
+  <div class="auth-container">
+    <img src="assets/CHILL.png" alt="Chill Logo" class="logo" />
+
+    <h2>Masuk</h2>
+    <p class="subtitle">Selamat datang kembali!</p>
+
+    <form action="#" method="post" id="loginForm">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" placeholder="Masukkan username" required />
+
+      <label for="password">Kata Sandi</label>
+      <input type="password" id="password" name="password" placeholder="Masukkan kata sandi" required />
+
+      <div class="helper">
+        <a href="register.html" class="register-link">Belum punya akun? Daftar</a>
+        <a href="#" class="forgot-link">Lupa kata sandi?</a>
+      </div>
+
+      <button type="submit" class="btn-login">Masuk</button>
+    </form>
+
+    <div class="separator">Atau</div>
+
+    <button class="google-btn">
+      <img src="assets/Google-logo.png" alt="Google" width="20" />
+      Masuk dengan Google
+    </button>
+  </div>
+</body>
+</html>
